@@ -1,5 +1,5 @@
 # Processor
-## Allen Ryu (ar706) && Rafael Rohr
+## Allen Ryu (ar706) && Rafael Rohr (rs716)
 
 ## Description of Design
 
